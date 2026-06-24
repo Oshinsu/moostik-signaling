@@ -1,0 +1,15 @@
+{
+  "name": "moostik-signaling",
+  "version": "1.0.0",
+  "description": "Serveur de signaling WebRTC + matchmaking pour Moostik Combat (Railway)",
+  "main": "signaling.js",
+  "scripts": {
+    "start": "node signaling.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
